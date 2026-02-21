@@ -1,0 +1,100 @@
+/* [DOC-7]*/
+:root {
+    --bg-color: #1e1e2e;
+    --container-bg: #2b2b3b;
+    --text-color: #e0e0e0;
+    --accent-color: #4caf50; 
+    --accent-hover: #45a049;
+    --input-bg: #181825;
+}
+
+body {
+    font-family: 'Courier New', monospace; /* [DOC-8]*/
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    margin: 0;
+}
+
+.container {
+    background-color: var(--container-bg);
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+    width: 100%;
+    max-width: 600px;
+}
+
+h1 {
+    text-align: center;
+    color: var(--accent-color);
+    margin-bottom: 0.5rem;
+}
+
+p {
+    text-align: center;
+    color: #a6a6a6;
+    margin-top: 0;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+textarea, input, select {
+    width: 100%;
+    background-color: var(--input-bg);
+    border: 1px solid #444;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    box-sizing: border-box; /* [DOC-9] */
+    font-family: inherit;
+    margin-bottom: 15px;
+}
+
+textarea {
+    height: 100px;
+    resize: vertical;
+}
+
+.controls {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.control-item {
+    flex: 1;
+    min-width: 120px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: var(--accent-color);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1.1rem;
+    margin-top: 10px;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background-color: var(--accent-hover);
+}
+
+small {
+    display: block;
+    margin-top: -10px;
+    margin-bottom: 15px;
+    font-size: 0.8rem;
+    color: #888;
+}

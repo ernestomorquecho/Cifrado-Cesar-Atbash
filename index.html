@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Herramienta de Cifrado</title>
+    <!--[DOC-1]:-->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>CIFRADO Y DESCIFRADO</h1>
+            <p>César & Atbash</p>
+        </header>
+
+        <main>
+            <div class="input-group">
+                <label for="input-text">Texto para cifrar:</label>
+                <!--[DOC-2]:-->
+                <textarea id="input-text" placeholder="Escribe tu mensaje aquí..."></textarea>
+            </div>
+
+            <!--[DOC-3]:-->
+            <div class="settings-group">
+                <label for="custom-alphabet">Caracteres para cifrar:</label>
+                <input type="text" id="custom-alphabet" value="abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789">
+            </div>
+
+            <div class="controls">
+                <div class="control-item">
+                    <label for="cipher-method">Método:</label>
+                    <select id="cipher-method">
+                        <option value="cesar">César</option>
+                        <option value="atbash">Atbash</option>
+                    </select>
+                </div>
+                <!--[DOC-4]:-->
+                <div class="control-item" id="shift-container">
+                    <label for="shift-amount">Cantidad de desplazamiento:</label>
+                    <input type="number" id="shift-amount" value="3" min="1">
+                </div>
+
+                <div class="control-item">
+                    <label for="action-type">Opcion:</label>
+                    <select id="action-type">
+                        <option value="encrypt">Cifrar</option>
+                        <option value="decrypt">Descifrar</option>
+                    </select>
+                </div>
+            </div>
+
+            <button id="execute-btn">Realizar</button>
+
+            <div class="output-group">
+                <label for="output-text">Texto cifrado/descifrado:</label>
+                <!--[DOC-5]:-->
+                <textarea id="output-text" readonly></textarea>
+            </div>
+        </main>
+    </div>
+    <!--[DOC-6]:-->
+    <script src="script.js"></script>
+</body>
+</html>
